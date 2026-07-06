@@ -5,7 +5,7 @@ This code example demonstrates the ADC range detection feature of the SAR ADC mo
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242514-adc-range-detection)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MTQiLCJTcGVjIE51bWJlciI6IjAwMi00MjUxNCIsIkRvYyBUaXRsZSI6IlBETDogQURDIHJhbmdlIGRldGVjdGlvbiIsInJpZCI6ImdvLnNoaW1hZGFAaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIxLjEuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MTQiLCJTcGVjIE51bWJlciI6IjAwMi00MjUxNCIsIkRvYyBUaXRsZSI6IlBETDogQURDIHJhbmdlIGRldGVjdGlvbiIsInJpZCI6ImdvLnNoaW1hZGFAaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIxLjIuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJBVVRPIiwiRG9jIEZhbWlseSI6IkFVVE8gTUNVIn0=)
 
 ## Requirements
 
@@ -301,6 +301,7 @@ Version | Description of change
 ------- | ---------------------
 1.0.0   | New code example
 1.1.0   | Added support for KIT_T2G_B-H-16M_LITE
+1.2.0   | Updated design.modus of the KIT_T2G_B-H-16M_LITE for addressing CLK warning      |
 <br>
 
 All referenced product or service names and trademarks are the property of their respective owners.
