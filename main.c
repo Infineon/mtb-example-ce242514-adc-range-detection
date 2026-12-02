@@ -7,7 +7,7 @@
 * Related Document: See README.md
 *
 *
-*******************************************************************************
+********************************************************************************
 * (c) 2026, Infineon Technologies AG, or an affiliate of Infineon
 * Technologies AG. All rights reserved.
 * This software, associated documentation and materials ("Software") is
@@ -35,6 +35,10 @@
 * explicitly approved by Infineon, the Software may not be used in any
 * application where a failure of the Product or any consequences of the use
 * thereof can reasonably be expected to result in personal injury.
+********************************************************************************/
+
+/*******************************************************************************
+* Header Files
 *******************************************************************************/
 #include "cybsp.h"
 #include "cy_retarget_io.h"
@@ -45,9 +49,6 @@
 *******************************************************************************/
 /* ADC interrupt priority */
 #define IRQ_PRIORITY            2
-
-/* Shift value for CPU IRQ number ('intSrc' of cy_stc_sysint_t consists of CPU IRQ number and system IRQ number) */
-#define CPU_IRQ_NUMBER_SHIFT    16
 
 /* ADC voltage levels */
 #define ADC_4_5V_LEVEL          ((uint16_t) (4095 * 4.5 / 5))
@@ -131,7 +132,7 @@ static void configureAdcRangeDetectionMode(cy_en_sar2_range_detection_mode_t det
     /* Set up the interrupt processing for ADC */
     cy_stc_sysint_t irqCfg =
     {
-        .intrSrc = ((NvicMux3_IRQn << CPU_IRQ_NUMBER_SHIFT) | SARADC_RangeDetectionChannel_IRQ),
+        .intrSrc = (cy_sysint_int_src_t)((NvicMux3_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | SARADC_RangeDetectionChannel_IRQ),
         .intrPriority = IRQ_PRIORITY,
     };
     if (Cy_SysInt_Init(&irqCfg, &handleAdcIrq) != CY_SYSINT_SUCCESS)
